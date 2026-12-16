@@ -1,6 +1,6 @@
 # eas_5022241019: Robot Patroli Otonom TurtleBot3
 
-Evaluasi Akhir Semester **Sistem Robot Otonom** (EE234755), Gasal 2026/2027, Departemen Teknik Elektro ITS.
+Evaluasi Akhir Semester **Sistem Robot Otonom**, Gasal 2026/2027, Departemen Teknik Elektro ITS.
 
 | | |
 |---|---|

@@ -7,7 +7,7 @@ Evaluasi Akhir Semester **Sistem Robot Otonom** (EE234755), Gasal 2026/2027, Dep
 | Nama | Faizal Fitrohni |
 | NRP | 5022241019 |
 | Video demo | https://youtu.be/i9iQFhawnJI |
-| Berkas rosbag | folder [`bags/`](https://github.com/faizalfit/EAS-SRO-TurtleBot3-Patrol/tree/main/bags) (`mapping.bag`, `mission.bag`) |
+| Berkas rosbag | [Google Drive](https://drive.google.com/drive/folders/1G8I7hLvuIddZR7jPxh_s3jkz_1irCa_k?usp=sharing) (`mapping.bag`, `mission.bag`; salinan juga ada di folder `bags/`) |
 
 TurtleBot3 Burger (simulasi Gazebo, ROS 1 Noetic) berpatroli di dunia `turtlebot3_house`:
 robot memakai peta hasil gmapping, melokalisasi diri dengan AMCL, mengunjungi titik patroli

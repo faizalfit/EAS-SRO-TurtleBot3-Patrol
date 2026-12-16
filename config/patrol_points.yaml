@@ -1,0 +1,10 @@
+# Titik patroli (frame map, satuan m dan rad), dikunjungi berurutan.
+# Dimuat ke parameter /mission_manager/patrol_points oleh eas_patrol.launch.
+# Titik dapat diganti di sini tanpa mengubah kode, atau dikirim lewat service /start_patrol.
+# Nama ruangan mengikuti config/rooms.yaml. Setelah titik terakhir robot kembali ke titik awal.
+patrol_points:
+  - {name: P1, room: R1 Ruang Rak Buku,    x: -6.30, y:  3.00, theta:  1.57}
+  - {name: P2, room: R6 Ruang Kabinet,     x: -6.50, y: -1.50, theta: -1.57}
+  - {name: P3, room: R3 Ruang Kecil,       x:  1.00, y:  3.50, theta:  1.57}
+  - {name: P4, room: R4 Ruang Meja Marmer, x:  6.30, y:  1.20, theta:  0.00}
+  - {name: P5, room: R5 Ruang Kafe,        x:  5.60, y: -4.30, theta: -1.57}

@@ -1,0 +1,39 @@
+# Pembagian ruangan turtlebot3_house (frame map, satuan meter).
+# Batas diambil dari posisi dinding pada model turtlebot3_house/model.sdf,
+# nama diberikan berdasarkan objek yang ada di dalam ruangan.
+rooms:
+  - id: R1
+    name: Ruang Rak Buku
+    objects: [bookshelf, cabinet_1]
+    x: [-7.5, -5.15]
+    y: [0.93, 5.27]
+  - id: R2
+    name: Ruang Utama
+    objects: [table, first_2015_trash_can_0]
+    x: [-5.15, -0.05]
+    y: [0.93, 5.27]
+  - id: R3
+    name: Ruang Kecil
+    objects: [first_2015_trash_can]
+    x: [-0.05, 2.3]
+    y: [0.93, 5.27]
+  - id: R4
+    name: Ruang Meja Marmer
+    objects: [table_marble, bookshelf_0, bookshelf_1]
+    x: [2.3, 7.5]
+    y: [-0.17, 5.27]
+  - id: R5
+    name: Ruang Kafe
+    objects: [cafe_table, cafe_table_0]
+    x: [4.9, 7.5]
+    y: [-5.27, -0.17]
+  - id: R6
+    name: Ruang Kabinet
+    objects: [cabinet, cabinet_0]
+    x: [-7.5, -5.15]
+    y: [-3.93, 0.93]
+  - id: L
+    name: Lorong
+    objects: []
+    x: [-5.15, 2.3]
+    y: [-0.17, 0.93]

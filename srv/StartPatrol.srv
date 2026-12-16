@@ -1,0 +1,7 @@
+# Memulai misi patroli.
+# Jika points kosong, mission_manager memakai titik dari parameter (config/patrol_points.yaml).
+geometry_msgs/Pose2D[] points   # titik patroli (x, y, theta) di frame map
+bool return_home                # kembali ke titik awal setelah titik terakhir
+---
+bool success
+string message

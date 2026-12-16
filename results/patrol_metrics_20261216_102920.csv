@@ -1,0 +1,8 @@
+no,titik,ruangan,x,y,theta,status,waktu_s,jarak_m,error_posisi_m,rintangan_min_m
+1,P1,R1 Ruang Rak Buku,-6.300,3.000,1.570,REACHED,26.7,5.05,0.032,0.81
+2,P2,R6 Ruang Kabinet,-6.500,-1.500,-1.570,REACHED,23.8,4.53,0.032,0.40
+3,P3,R3 Ruang Kecil,1.000,3.500,1.570,REACHED,101.5,21.01,0.031,0.37
+4,P4,R4 Ruang Meja Marmer,6.300,1.200,0.000,REACHED,40.2,8.19,0.024,0.38
+5,P5,R5 Ruang Kafe,5.600,-4.300,-1.570,REACHED,28.0,5.55,0.107,0.41
+6,HOME,Titik awal,-3.013,0.973,-0.002,REACHED,71.9,14.56,0.015,0.16
+TOTAL,,,,,,,292.1,58.88,,

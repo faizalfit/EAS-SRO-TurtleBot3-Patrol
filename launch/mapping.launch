@@ -1,0 +1,40 @@
+<!--
+  Soal 3 - Pemetaan (SLAM) turtlebot3_house dengan gmapping.
+  Menjalankan: Gazebo (turtlebot3_house) + gmapping + RViz + rosbag record.
+
+  Pemakaian:
+    roslaunch eas_5022241019 mapping.launch
+    (terminal lain) rosrun turtlebot3_teleop turtlebot3_teleop_key
+    (setelah peta lengkap, terminal lain) rosrun eas_5022241019 save_map.py
+    lalu Ctrl+C di terminal launch ini agar mapping.bag tertutup dengan benar.
+-->
+<launch>
+  <arg name="model"      default="burger"/>
+  <arg name="open_rviz"  default="true"/>
+  <arg name="record"     default="true"/>
+  <arg name="bag_path"   default="$(find eas_5022241019)/bags/mapping.bag"/>
+
+  <!-- Posisi spawn default turtlebot3_house -->
+  <arg name="x_pos" default="-3.0"/>
+  <arg name="y_pos" default="1.0"/>
+  <arg name="z_pos" default="0.0"/>
+
+  <!-- 1. Simulasi Gazebo: dunia turtlebot3_house + robot -->
+  <include file="$(find turtlebot3_gazebo)/launch/turtlebot3_house.launch">
+    <arg name="model" value="$(arg model)"/>
+    <arg name="x_pos" value="$(arg x_pos)"/>
+    <arg name="y_pos" value="$(arg y_pos)"/>
+    <arg name="z_pos" value="$(arg z_pos)"/>
+  </include>
+
+  <!-- 2. SLAM gmapping (+ robot_state_publisher dan RViz dari turtlebot3_slam) -->
+  <include file="$(find turtlebot3_slam)/launch/turtlebot3_slam.launch">
+    <arg name="model"        value="$(arg model)"/>
+    <arg name="slam_methods" value="gmapping"/>
+    <arg name="open_rviz"    value="$(arg open_rviz)"/>
+  </include>
+
+  <!-- 3. Rekam data pemetaan: /scan /odom /tf /tf_static -->
+  <node if="$(arg record)" pkg="rosbag" type="record" name="mapping_recorder"
+        args="-O $(arg bag_path) /scan /odom /tf /tf_static" output="screen"/>
+</launch>
